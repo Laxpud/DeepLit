@@ -1,0 +1,22 @@
+{
+  "name": "deeplit-zotero-tag-classifier",
+  "description": "A Zotero-oriented academic literature classification skill using project-only Collections and tag-first knowledge organization.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Laxpud"
+  },
+  "homepage": "https://github.com/Laxpud/my-awesome-vibekits",
+  "repository": "https://github.com/Laxpud/my-awesome-vibekits",
+  "license": "MIT",
+  "keywords": [
+    "zotero",
+    "literature-classification",
+    "research-workflow",
+    "academic-papers",
+    "tags",
+    "collections"
+  ],
+  "skills": [
+    "./skills/"
+  ]
+}

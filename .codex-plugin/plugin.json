@@ -1,0 +1,38 @@
+{
+  "name": "deeplit-zotero-tag-classifier",
+  "version": "1.0.0",
+  "description": "A Zotero-oriented academic literature classification skill using project-only Collections and tag-first knowledge organization.",
+  "author": {
+    "name": "Laxpud",
+    "url": "https://github.com/Laxpud"
+  },
+  "homepage": "https://github.com/Laxpud/my-awesome-vibekits",
+  "repository": "https://github.com/Laxpud/my-awesome-vibekits",
+  "license": "MIT",
+  "keywords": [
+    "zotero",
+    "literature-classification",
+    "research-workflow",
+    "academic-papers",
+    "tags",
+    "collections"
+  ],
+  "skills": "skills",
+  "interface": {
+    "displayName": "DeepLit Zotero Tag Classifier",
+    "shortDescription": "Classify papers with Zotero tags",
+    "longDescription": "A platform-neutral skill adapted from Laxpud Vibekits for designing Zotero tag taxonomies, classifying papers from metadata, and migrating topic Collections into durable research tags.",
+    "developerName": "Laxpud",
+    "category": "Productivity",
+    "capabilities": [
+      "Skills"
+    ],
+    "websiteURL": "https://github.com/Laxpud/my-awesome-vibekits",
+    "defaultPrompt": [
+      "Classify this paper with Zotero tags.",
+      "Design a Zotero tag taxonomy for my library.",
+      "Convert topic Collections into research tags."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

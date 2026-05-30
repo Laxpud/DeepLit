@@ -1,0 +1,27 @@
+{
+  "name": "deeplit-zotero-tag-classifier-dev",
+  "description": "Development marketplace for the DeepLit Zotero tag classifier plugin",
+  "owner": {
+    "name": "Laxpud"
+  },
+  "plugins": [
+    {
+      "name": "deeplit-zotero-tag-classifier",
+      "description": "Classify and reorganize Zotero paper libraries with tag-first knowledge organization.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Laxpud"
+      },
+      "source": "./",
+      "category": "workflow",
+      "tags": [
+        "zotero",
+        "literature-classification",
+        "research-workflow",
+        "academic-papers",
+        "tags",
+        "collections"
+      ]
+    }
+  ]
+}
